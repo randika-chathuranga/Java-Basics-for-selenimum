@@ -58,7 +58,13 @@ public class StringHandle {
 		
 		*/
 		
+		//Try to reverse the String
 		
+		//string buffer, string builder
+		
+		//immutable & Mutable
+		
+		//String comparison(Equal/)
 		
 		
 		
